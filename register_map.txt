@@ -1,0 +1,5 @@
+CONTROL_REG  Address 0x00
+STATUS_REG   Address 0x04
+DATA_REG     Address 0x08
+VERSION_REG  Address 0x0C
+
