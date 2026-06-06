@@ -53,3 +53,7 @@ Verified Scenarios:
 ## Results
 
 Successful simulation demonstrated correct APB protocol operation and register functionality.
+
+## Author
+
+Snigdha Roy Chowdhury
